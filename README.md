@@ -1,16 +1,38 @@
-## Hi there 👋
+# Olá, eu sou Alberto Senna — Beto da Web 👋
 
-<!--
-**ogazetanews-cyber/ogazetanews-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Jornalista e criador digital em **Senador Canedo (GO)**, com mais de 26 anos de jornalismo. Trabalho com notícias, sites, blogs, cursos online e inteligência artificial aplicada à presença digital de pessoas e empresas.
 
-Here are some ideas to get you started:
+## 📰 O Gazeta
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Portal de notícias de Senador Canedo e de Goiás, com cobertura local, regional e nacional.
+
+- Portal: [ogazeta.com.br](https://ogazeta.com.br)
+- Instagram: [@ogazetanews.com.br](https://www.instagram.com/ogazetanews.com.br/)
+- YouTube: [@ogazetanews](https://www.youtube.com/@ogazetanews)
+
+## 💻 SG Digital Home
+
+Sites e blogs para o seu negócio. **O preço não é problema — somos a solução da sua presença digital.**
+
+- Conheça: [sgdigitalhome.com.br](https://sgdigitalhome.com.br)
+
+## 🎓 Capacita Brasil
+
+Plataforma de cursos online com certificado, para aprender e se qualificar de onde estiver.
+
+- Conheça: [capacitabrasil.com.br](https://capacitabrasil.com.br)
+
+## 🤖 IA na Prática
+
+Conteúdo e formação sobre inteligência artificial aplicada ao trabalho real: conteúdo, sites, atendimento e produtividade.
+
+## 🎬 Canais e conteúdo
+
+- YouTube O Gazeta: [@ogazetanews](https://www.youtube.com/@ogazetanews)
+- YouTube Pingo e Turma (infantil): [Pingo e Turma](https://www.youtube.com/channel/UCAK5vZav1xFlOnH8TGrIjYA)
+- Instagram: [@ogazetanews.com.br](https://www.instagram.com/ogazetanews.com.br/)
+- Facebook: [Alberto Senna](https://www.facebook.com/albertosenna10)
+
+---
+
+*Senador Canedo, Goiás, Brasil — jornalismo, presença digital e IA na prática.*
