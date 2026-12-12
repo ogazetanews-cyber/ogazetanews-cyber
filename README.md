@@ -1,6 +1,6 @@
 # Olá, eu sou Alberto Senna — Beto da Web 👋
 
-Jornalista e criador digital em **Senador Canedo (GO)**, com mais de 26 anos de jornalismo. Trabalho com notícias, sites, blogs, cursos online e inteligência artificial aplicada à presença digital de pessoas e empresas.
+Jornalista, profissional multimídia e criador digital, com mais de 26 anos de jornalismo e atuação multimídia. Com base em Senador Canedo (GO), atendo online clientes e alunos no Brasil e no mundo. Trabalho com notícias, sites, blogs, cursos online e inteligência artificial aplicada à presença digital de pessoas e empresas.
 
 ## 📰 O Gazeta
 
@@ -35,4 +35,4 @@ Conteúdo e formação sobre inteligência artificial aplicada ao trabalho real:
 
 ---
 
-*Senador Canedo, Goiás, Brasil — jornalismo, presença digital e IA na prática.*
+*Base em Senador Canedo (GO) — atendimento online para o Brasil e o mundo. Jornalismo, presença digital e IA na prática.*
