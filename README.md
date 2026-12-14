@@ -32,6 +32,7 @@ Conteúdo e formação sobre inteligência artificial aplicada ao trabalho real:
 - YouTube Pingo e Turma (infantil): [Pingo e Turma](https://www.youtube.com/channel/UCAK5vZav1xFlOnH8TGrIjYA)
 - Instagram: [@ogazetanews.com.br](https://www.instagram.com/ogazetanews.com.br/)
 - Facebook: [Alberto Senna](https://www.facebook.com/albertosenna10)
+- LinkedIn: [Alberto Senna](https://www.linkedin.com/in/alberto-pereira-senna-a024261b6/)
 
 ---
 
